@@ -1,0 +1,31 @@
+{
+  "project": {
+    "name": "demeter",
+    "description": "A utility command-line interface for daily-use functions, built with Rust, clap, and ratatui",
+    "version": "0.1.0"
+  },
+  "features": [
+    {
+      "id": "feature-001",
+      "name": "Time Tracking",
+      "description": {
+        "purpose": "Track working hours per day with automatic defaults and manual override capability.",
+        "acceptance_criteria": [
+          "Automatically logs 8 hours for each weekday (Monday-Friday)",
+          "Does not log hours for Saturday and Sunday by default",
+          "User can manually add/modify time via CLI command: `demeter timetrack add {time}`",
+          "Time entries are persisted across sessions",
+          "User can view logged hours for a given period"
+        ]
+      },
+      "status": "proposed",
+      "priority": "high",
+      "dependencies": [],
+      "created": "2025-12-06",
+      "updated": "2025-12-06",
+      "notes": [
+        "Initial feature proposal"
+      ]
+    }
+  ]
+}
